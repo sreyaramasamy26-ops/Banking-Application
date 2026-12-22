@@ -1,0 +1,25 @@
+# Build files
+target/
+build/
+*.class
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Secrets
+.env
+.env.*
+
+# Database files
+*.db
+*.sqlite
+
+# Temporary files
+*.log
+*.bak
+*.swp
